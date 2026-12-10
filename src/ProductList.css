@@ -250,3 +250,13 @@ body {
         text-align: center; /* Align text to the center */
       }
   }
+.product-description {
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.product-button:disabled,
+.product-button.added-to-cart:hover {
+    background-color: grey;
+    cursor: not-allowed;
+}
